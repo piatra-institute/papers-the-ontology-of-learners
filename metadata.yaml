@@ -1,0 +1,45 @@
+slug: the-ontology-of-learners
+web_slug: the-ontology-of-learners
+title: 'The Ontology of Learners: Types of Learning, History Boundaries and Collective Repair'
+header: THE ONTOLOGY OF LEARNERS
+created: 2026-12
+date: December 2026
+paper_dir: paper
+has_simulation: true
+claims_target: claims.yaml
+genre: formal analysis and operational taxonomy with proofs and exact computational verification
+coined_terms: []
+repo: git@github.com:piatra-institute/papers-the-ontology-of-learners.git
+github: https://github.com/piatra-institute/papers-the-ontology-of-learners
+status: published
+abstract: 'When parts of a system train together and later acquire a fresh task, what kind of learner
+  has formed, which components must retain a shared history, and what separates historical coupling from
+  active self-repair? We prove two formal obstructions that break any one-dimensional ladder of learner
+  types: state-augmentation equivalence collapses finite meta-learning stacks into a single fixed transition
+  kernel without interventions isolating meta-states, and monotone score rescalings reverse plasticity
+  curvature while bounded scores exclude sustained positive acceleration. Replacing the ladder with a
+  six-axis operational ontology yields an intervention-defined taxonomy of five learner types bounded
+  at endogenous valuation and phenomenal experience. Recombining trained roles across independent histories
+  while holding fresh-task evaluation fixed determines a unique finest sufficient partition $\pi_* = \bigvee_{\sigma:
+  a_\sigma \ne 0} \sigma$, which can jump to the whole collective while every local marginal or every
+  proper subgroup remains stationary. With at most $k$ donors per assembly, noiseless recovery holds on
+  $\mathcal{V}_{k-1}$ and fails on $\mathcal{V}_k$, and worst-case error amplification obeys $A_k(1/b)
+  \le K(\rho, k) \le A_k(1/B) \le A_k(0)$, attaining the lower bound if and only if $\operatorname{lcm}(1,
+  \dots, k)$ divides $b$. Conversely, a split penalty $g$ on an $r$-state component forces prediction
+  error $e$ to satisfy $1 - 1/r - g \ge \frac{4(\sqrt{2}-1)}{r} e$. For exchangeable collectives, signed
+  independent-mixture variation $\mathcal{C}(P)$ tracks acquisition and split detectability linearly,
+  separates functional regeneration ($\lceil \log_2 \binom{n}{r} \rceil$ bits) from prior identity ($1/r!$),
+  and separates connected majority repair ($(3\rho - \rho^3)/2$) from every cut ($\rho$). No inference
+  of consciousness follows.'
+checks: 2026-11
+web_blurb: When parts of a system train together and later learn a new task, what kind of learner has
+  formed, which components must keep a shared history, and what distinguishes historical coupling from
+  active self-repair? This paper proves why any one-dimensional ladder of learner types breaks under state-augmentation
+  equivalence and curvature scale-dependence, replacing it with a six-axis operational ontology and a
+  five-type intervention taxonomy bounded explicitly at endogenous valuation and consciousness. Using
+  donor recombinations on the partition lattice, it derives the unique finest history boundary, proves
+  a sharp finite-donor error amplification theorem governed by divisibility by the least common multiple
+  of the integers from 1 through k, and establishes a sharp predictability bound from split penalties.
+  For exchangeable collectives, signed independent-mixture variation links collective learning and split
+  detectability linearly, separates functional regeneration from historical identity, and isolates connected
+  internal repair strictly above every separated cut.

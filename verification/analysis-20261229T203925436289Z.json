@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "analysis",
+  "started": "2026-12-29T20:24:46.593207+00:00",
+  "finished": "2026-12-29T20:25:08.237716+00:00",
+  "command": [
+    ".venv/bin/python",
+    "run_all.py"
+  ],
+  "cwd": "simulation",
+  "runtime": {
+    "scope": "recorder",
+    "python": "3.12.4 (v3.12.4:8e8a4baf65, Jun  6 2024, 17:33:18) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "platform": "macOS-15.1-arm64-arm-64bit"
+  },
+  "execution_result": null,
+  "execution": {
+    "status": "PASS",
+    "exit_code": 0,
+    "detail": "command completed"
+  },
+  "input_scope": "execution-v1",
+  "additional_inputs": [],
+  "inputs": {
+    "simulation/boundaries.py": "1433fa7eac8d3a4e9f66bb80d6c9999f495a61622ca60ff0a66ad629aa03230b",
+    "simulation/collective_repair.py": "fad85a37ece098168b807557af7799d58c8ebe94f802c53c2c2b62d8d955a911",
+    "simulation/figures.py": "dd8e92eb39c8c35f762cffab4921795068bbefa584fd88c19e638ec91ac299c7",
+    "simulation/finite_donor.py": "b959d49422f8f38895e1148c7a28713d1b5829edc20666c6aae765715de2302e",
+    "simulation/predictability.py": "9ab83298c007418e5bf8c9978a1f2cc77527e0a9468330561d50e5331b2679b7",
+    "simulation/pyproject.toml": "8840c99589a344906aac4fb719815d194204552d119d15407477b959c8fcdd48",
+    "simulation/run_all.py": "e2b3dc94b77352f967de686f033cd25eb1151b2f0348f1b9c4e0f8c90a36201e",
+    "simulation/tests/test_study.py": "59b270362cf43dc82cd80dc947a09185ad929023fca2e0066b4860cac2a4f06a",
+    "simulation/uv.lock": "2859e87c59f663d7ab6c0903905894d635b563e5175a63a5c951d78a7e46d420"
+  },
+  "artifacts": {
+    "simulation/output/results.json": "66cf6a62cd0336db3a0a8fbc79c1875926be89c19ee134118e28760d8cdbfe56"
+  }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: 'The Ontology of Learners: Types of Learning, History Boundaries and Collective Repair'
+authors:
+- name: PIATRA Institute
+date-released: '2026-12-01'
+url: https://piatra.institute/papers/the-ontology-of-learners.pdf
+repository-code: https://github.com/piatra-institute/papers-the-ontology-of-learners
+abstract: 'When parts of a system train together and later acquire a fresh task, what kind of learner has formed, which components must retain a shared history, and what separates historical coupling from active self-repair? We prove two formal obstructions that break any one-dimensional ladder of learner types: state-augmentation equivalence collapses finite meta-learning stacks into a single fixed transition kernel without interventions isolating meta-states, and monotone score rescalings reverse plasticity curvature while bounded scores exclude sustained positive acceleration. Replacing the ladder with a six-axis operational ontology yields an intervention-defined taxonomy of five learner types bounded at endogenous valuation and phenomenal experience. Recombining trained roles across independent histories while holding fresh-task evaluation fixed determines a unique finest sufficient partition $\pi_* = \bigvee_{\sigma: a_\sigma \ne 0} \sigma$, which can jump to the whole collective while every local marginal or every proper subgroup remains stationary. With at most $k$ donors per assembly, noiseless recovery holds on $\mathcal{V}_{k-1}$ and fails on $\mathcal{V}_k$, and worst-case error amplification obeys $A_k(1/b) \le K(\rho, k) \le A_k(1/B) \le A_k(0)$, attaining the lower bound if and only if $\operatorname{lcm}(1, \dots, k)$ divides $b$. Conversely, a split penalty $g$ on an $r$-state component forces prediction error $e$ to satisfy $1 - 1/r - g \ge \frac{4(\sqrt{2}-1)}{r} e$. For exchangeable collectives, signed independent-mixture variation $\mathcal{C}(P)$ tracks acquisition and split detectability linearly, separates functional regeneration ($\lceil \log_2 \binom{n}{r} \rceil$ bits) from prior identity ($1/r!$), and separates connected majority repair ($(3\rho - \rho^3)/2$) from every cut ($\rho$). No inference of consciousness follows.'
+preferred-citation:
+  type: article
+  title: 'The Ontology of Learners: Types of Learning, History Boundaries and Collective Repair'
+  authors:
+  - name: PIATRA Institute
+  date-published: '2026-12-01'
+  url: https://piatra.institute/papers/the-ontology-of-learners.pdf
+  repository-code: https://github.com/piatra-institute/papers-the-ontology-of-learners

@@ -1,0 +1,867 @@
+# CSL references with stable IDs; cite using Pandoc [@id] syntax.
+# Record identities and supporting passages in sources.md and claims.yaml.
+references:
+- id: abel2025
+  type: article
+  title: Agency Is Frame-Dependent
+  author:
+  - family: Abel
+    given: David
+  - family: Barreto
+    given: André
+  - family: Bowling
+    given: Michael
+  - family: Dabney
+    given: Will
+  - family: Dong
+    given: Shi
+  - family: Hansen
+    given: Steven
+  - family: Harutyunyan
+    given: Anna
+  - family: Khetarpal
+    given: Khimya
+  - family: Lyle
+    given: Clare
+  - family: Pascanu
+    given: Razvan
+  - family: Piliouras
+    given: Georgios
+  - family: Precup
+    given: Doina
+  - family: Richens
+    given: Jonathan
+  - family: Rowland
+    given: Mark
+  - family: Schaul
+    given: Tom
+  - family: Singh
+    given: Satinder
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2025
+  DOI: 10.48550/arXiv.2502.04403
+  URL: https://arxiv.org/abs/2502.04403
+- id: acevedo2025
+  type: article-journal
+  title: The Wonderful Geometry of the Vandermonde Map
+  author:
+  - family: Acevedo
+    given: Jose
+  - family: Blekherman
+    given: Grigoriy
+  - family: Debus
+    given: Sebastian
+  - family: Riener
+    given: Cordian
+  container-title: Foundations of Computational Mathematics
+  issued:
+    date-parts:
+    - - 2025
+  volume: '26'
+  issue: '4'
+  page: 2005-2051
+  DOI: 10.1007/s10208-025-09718-6
+- id: albert2015
+  type: article-journal
+  title: Bootstrap and permutation tests of independence for point processes
+  author:
+  - family: Albert
+    given: Mélisande
+  - family: Bouret
+    given: Yann
+  - family: Fromont
+    given: Magalie
+  - family: Reynaud-Bouret
+    given: Patricia
+  container-title: The Annals of Statistics
+  issued:
+    date-parts:
+    - - 2015
+  volume: '43'
+  issue: '6'
+  page: 2537-2564
+  DOI: 10.1214/15-AOS1351
+- id: alonsomeijide2024
+  type: report
+  title: The partition lattice value for global cooperative games
+  author:
+  - family: Alonso-Meijide
+    given: José María
+  - family: Álvarez-Mozos
+    given: Mikel
+  - family: Fiestras-Janeiro
+    given: María Gloria
+  - family: Jiménez-Losada
+    given: Andrés
+  publisher: Universitat de Barcelona, UB Economics Working Paper E24/473
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://diposit.ub.edu/dspace/bitstream/2445/215607/1/WP_473_Alvarez_Mozos.pdf
+- id: amir2026
+  type: article-journal
+  title: Preference-Based Representations for Collective Agency
+  author:
+  - family: Amir
+    given: Nadav
+  - family: van Vugt
+    given: Marieke
+  - family: Fraser
+    given: Maia
+  container-title: Topics in Cognitive Science
+  issued:
+    date-parts:
+    - - 2026
+  DOI: 10.1111/tops.70055
+- id: argote2018
+  type: article-journal
+  title: The Effects of Communication Networks and Turnover on Transactive Memory and Group Performance
+  author:
+  - family: Argote
+    given: Linda
+  - family: Aven
+    given: Brandy L.
+  - family: Kush
+    given: Jonathan
+  container-title: Organization Science
+  issued:
+    date-parts:
+    - - 2018
+  volume: '29'
+  issue: '2'
+  page: 191-206
+  DOI: 10.1287/orsc.2017.1176
+- id: baake2016
+  type: article-journal
+  title: The general recombination equation in continuous time and its solution
+  author:
+  - family: Baake
+    given: Ellen
+  - family: Baake
+    given: Michael
+  - family: Salamat
+    given: Majid
+  container-title: Discrete and Continuous Dynamical Systems
+  issued:
+    date-parts:
+    - - 2016
+  volume: '36'
+  issue: '1'
+  page: 63-95
+  DOI: 10.3934/dcds.2016.36.63
+- id: baltieri2024
+  type: manuscript
+  title: Mathematical approaches to the study of agents
+  author:
+  - family: Baltieri
+    given: Manuel
+  - family: Suzuki
+    given: Keisuke
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://manuelbaltieri.com/assets/pdf/MathematicalApproachesAgency.pdf
+- id: bateson1972
+  type: chapter
+  title: The Logical Categories of Learning and Communication
+  author:
+  - family: Bateson
+    given: Gregory
+  container-title: Steps to an Ecology of Mind
+  publisher: Chandler Publishing Company
+  publisher-place: San Francisco
+  issued:
+    date-parts:
+    - - 1972
+  page: 279-308
+- id: chalupka2016
+  type: paper-conference
+  title: Multi-Level Cause-Effect Systems
+  author:
+  - family: Chalupka
+    given: Krzysztof
+  - family: Eberhardt
+    given: Frederick
+  - family: Perona
+    given: Pietro
+  container-title: Proceedings of the 19th International Conference on Artificial Intelligence and Statistics (AISTATS), PMLR
+  issued:
+    date-parts:
+    - - 2016
+  volume: '51'
+  page: 361-369
+  URL: https://proceedings.mlr.press/v51/chalupka16.html
+- id: collet2023
+  type: article-journal
+  title: 'Mechanisms of collective learning: how can animal groups improve collective performance when repeating a task?'
+  author:
+  - family: Collet
+    given: Julien
+  - family: Morford
+    given: Joe
+  - family: Lewin
+    given: Patrick
+  - family: Bonnet-Lebrun
+    given: Anne-Sophie
+  - family: Sasaki
+    given: Takao
+  - family: Biro
+    given: Dora
+  container-title: Philosophical Transactions of the Royal Society B
+  issued:
+    date-parts:
+    - - 2023
+  volume: '378'
+  issue: '1874'
+  page: '20220060'
+  DOI: 10.1098/rstb.2022.0060
+- id: cortespoza2026
+  type: article-journal
+  title: 'When does a collection become an agent? Aligned error correction and identity persistence in multiscale systems'
+  author:
+  - family: Cortés-Poza
+    given: Yuriria
+  container-title: BioSystems
+  issued:
+    date-parts:
+    - - 2026
+  volume: '270'
+  page: '105970'
+  DOI: 10.1016/j.biosystems.2026.105970
+- id: dohare2024
+  type: article-journal
+  title: Loss of plasticity in deep continual learning
+  author:
+  - family: Dohare
+    given: Shibhansh
+  - family: Hernandez-Garcia
+    given: J. Fernando
+  - family: Lan
+    given: Qingfeng
+  - family: Rahman
+    given: Parash
+  - family: Mahmood
+    given: A. Rupam
+  - family: Sutton
+    given: Richard S.
+  container-title: Nature
+  issued:
+    date-parts:
+    - - 2024
+  volume: '632'
+  issue: '8026'
+  page: 768-774
+  DOI: 10.1038/s41586-024-07711-7
+- id: dowling1975
+  type: article-journal
+  title: Whitney number inequalities for geometric lattices
+  author:
+  - family: Dowling
+    given: T. A.
+  - family: Wilson
+    given: R. M.
+  container-title: Proceedings of the American Mathematical Society
+  issued:
+    date-parts:
+    - - 1975
+  volume: '47'
+  issue: '2'
+  page: 504-512
+  DOI: 10.2307/2039773
+- id: finn2017
+  type: paper-conference
+  title: Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks
+  author:
+  - family: Finn
+    given: Chelsea
+  - family: Abbeel
+    given: Pieter
+  - family: Levine
+    given: Sergey
+  container-title: Proceedings of the 34th International Conference on Machine Learning (ICML), PMLR
+  issued:
+    date-parts:
+    - - 2017
+  volume: '70'
+  page: 1126-1135
+  URL: https://proceedings.mlr.press/v70/finn17a.html
+- id: fong2019
+  type: paper-conference
+  title: 'Backprop as Functor: A compositional perspective on supervised learning'
+  author:
+  - family: Fong
+    given: Brendan
+  - family: Spivak
+    given: David I.
+  - family: Tuyéras
+    given: Rémy
+  container-title: 2019 34th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)
+  issued:
+    date-parts:
+    - - 2019
+  page: 1-13
+  DOI: 10.1109/LICS.2019.8785665
+- id: friston2013
+  type: article-journal
+  title: Life as we know it
+  author:
+  - family: Friston
+    given: Karl
+  container-title: Journal of the Royal Society Interface
+  issued:
+    date-parts:
+    - - 2013
+  volume: '10'
+  issue: '86'
+  page: '20130475'
+  DOI: 10.1098/rsif.2013.0475
+- id: geiger2022
+  type: paper-conference
+  title: Inducing Causal Structure for Interpretable Neural Networks
+  author:
+  - family: Geiger
+    given: Atticus
+  - family: Wu
+    given: Zhengxuan
+  - family: Lu
+    given: Hanson
+  - family: Rozner
+    given: Josh
+  - family: Kreiss
+    given: Elisa
+  - family: Icard
+    given: Thomas
+  - family: Goodman
+    given: Noah
+  - family: Potts
+    given: Christopher
+  container-title: Proceedings of the 39th International Conference on Machine Learning (ICML), PMLR
+  issued:
+    date-parts:
+    - - 2022
+  volume: '162'
+  page: 7324-7338
+  URL: https://proceedings.mlr.press/v162/geiger22a.html
+- id: hledik2019
+  type: paper-conference
+  title: A Tight Upper Bound on Mutual Information
+  author:
+  - family: Hledík
+    given: Michal
+  - family: Sokolowski
+    given: Thomas R.
+  - family: Tkačik
+    given: Gašper
+  container-title: 2019 IEEE Information Theory Workshop (ITW)
+  issued:
+    date-parts:
+    - - 2019
+  page: 1-5
+  DOI: 10.1109/ITW44776.2019.8989292
+- id: hoeffding1963
+  type: article-journal
+  title: Probability Inequalities for Sums of Bounded Random Variables
+  author:
+  - family: Hoeffding
+    given: Wassily
+  container-title: Journal of the American Statistical Association
+  issued:
+    date-parts:
+    - - 1963
+  volume: '58'
+  issue: '301'
+  page: 13-30
+  DOI: 10.1080/01621459.1963.10500830
+- id: hoel2013
+  type: article-journal
+  title: Quantifying causal emergence shows that macro can beat micro
+  author:
+  - family: Hoel
+    given: Erik P.
+  - family: Albantakis
+    given: Larissa
+  - family: Tononi
+    given: Giulio
+  container-title: Proceedings of the National Academy of Sciences
+  issued:
+    date-parts:
+    - - 2013
+  volume: '110'
+  issue: '49'
+  page: 19790-19795
+  DOI: 10.1073/pnas.1314922110
+- id: hu2020
+  type: paper-conference
+  title: '"Other-Play" for Zero-Shot Coordination'
+  author:
+  - family: Hu
+    given: Hengyuan
+  - family: Lerer
+    given: Adam
+  - family: Peysakhovich
+    given: Alex
+  - family: Foerster
+    given: Jakob
+  container-title: Proceedings of the 37th International Conference on Machine Learning (ICML), PMLR
+  issued:
+    date-parts:
+    - - 2020
+  volume: '119'
+  page: 4399-4410
+  URL: https://proceedings.mlr.press/v119/hu20a.html
+- id: janson2021
+  type: article-journal
+  title: Tensor norms on ordered normed spaces, polarization constants, and exchangeable distributions
+  author:
+  - family: Janson
+    given: Svante
+  container-title: Mathematische Nachrichten
+  issued:
+    date-parts:
+    - - 2021
+  volume: '294'
+  issue: '8'
+  page: 1484-1522
+  DOI: 10.1002/mana.201900274
+- id: kenton2023
+  type: article-journal
+  title: Discovering agents
+  author:
+  - family: Kenton
+    given: Zachary
+  - family: Kumar
+    given: Ramana
+  - family: Farquhar
+    given: Sebastian
+  - family: Richens
+    given: Jonathan
+  - family: MacDermott
+    given: Matt
+  - family: Everitt
+    given: Tom
+  container-title: Artificial Intelligence
+  issued:
+    date-parts:
+    - - 2023
+  volume: '322'
+  page: '103963'
+  DOI: 10.1016/j.artint.2023.103963
+- id: kovacec2012
+  type: article-journal
+  title: A note on extrema of linear combinations of elementary symmetric functions
+  author:
+  - family: Kovačec
+    given: Alexander
+  - family: Kuhlmann
+    given: Salma
+  - family: Riener
+    given: Cordian
+  container-title: Linear and Multilinear Algebra
+  issued:
+    date-parts:
+    - - 2012
+  volume: '60'
+  issue: '2'
+  page: 219-224
+  DOI: 10.1080/03081087.2011.588438
+- id: krakauer2020
+  type: article-journal
+  title: The information theory of individuality
+  author:
+  - family: Krakauer
+    given: David C.
+  - family: Bertschinger
+    given: Nils
+  - family: Olbrich
+    given: Eckehard
+  - family: Flack
+    given: Jessica C.
+  - family: Ay
+    given: Nihat
+  container-title: Theory in Biosciences
+  issued:
+    date-parts:
+    - - 2020
+  volume: '139'
+  issue: '2'
+  page: 209-223
+  DOI: 10.1007/s12064-020-00313-7
+- id: lanctot2017
+  type: article
+  title: A Unified Game-Theoretic Approach to Multiagent Reinforcement Learning
+  author:
+  - family: Lanctot
+    given: Marc
+  - family: Zambaldi
+    given: Vinícius
+  - family: Gruslys
+    given: Audrunas
+  - family: Lazaridou
+    given: Angeliki
+  - family: Tuyls
+    given: Karl
+  - family: Pérolat
+    given: Julien
+  - family: Silver
+    given: David
+  - family: Graepel
+    given: Thore
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2017
+  DOI: 10.48550/arXiv.1711.00832
+  URL: https://arxiv.org/abs/1711.00832
+- id: levin2025
+  type: post-weblog
+  title: 'Learning to Be: how learning strengthens the emergent nature of collective intelligence in a minimal agent'
+  author:
+  - family: Levin
+    given: Michael
+  container-title: Forms of life, forms of mind
+  issued:
+    date-parts:
+    - - 2025
+      - 1
+      - 19
+  URL: https://thoughtforms.life/learning-to-be-how-learning-strengthens-the-emergent-nature-of-collective-intelligence-in-a-minimal-agent/
+- id: lewis2005
+  type: article-journal
+  title: Transactive Memory Systems, Learning, and Learning Transfer
+  author:
+  - family: Lewis
+    given: Kyle
+  - family: Lange
+    given: Donald
+  - family: Gillis
+    given: Lynette
+  container-title: Organization Science
+  issued:
+    date-parts:
+    - - 2005
+  volume: '16'
+  issue: '6'
+  page: 581-598
+  DOI: 10.1287/orsc.1050.0143
+- id: liu2023
+  type: article
+  title: Interaction Measures, Partition Lattices and Kernel Tests for High-Order Interactions
+  author:
+  - family: Liu
+    given: Zhaolu
+  - family: Peach
+    given: Robert L.
+  - family: Mediano
+    given: Pedro A. M.
+  - family: Barahona
+    given: Mauricio
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2023
+  DOI: 10.48550/arXiv.2306.00904
+  URL: https://arxiv.org/abs/2306.00904
+- id: lovden2026
+  type: article-journal
+  title: 'Learning: One definition to rule them all?'
+  author:
+  - family: Lövdén
+    given: Martin
+  - family: Hansson
+    given: Isabelle
+  - family: Voits
+    given: Toms
+  container-title: <span class="nocase">npj</span> Science of Learning
+  issued:
+    date-parts:
+    - - 2026
+  volume: '11'
+  issue: '1'
+  DOI: 10.1038/s41539-026-00441-7
+- id: lu2023
+  type: article
+  title: Arbitrary Order Meta-Learning with Simple Population-Based Evolution
+  author:
+  - family: Lu
+    given: Chris
+  - family: Towers
+    given: Sebastian
+  - family: Foerster
+    given: Jakob
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2023
+  DOI: 10.48550/arXiv.2303.09478
+  URL: https://arxiv.org/abs/2303.09478
+- id: moreland1996
+  type: chapter
+  title: 'Socially Shared Cognition at Work: Transactive Memory and Group Performance'
+  author:
+  - family: Moreland
+    given: Richard L.
+  - family: Argote
+    given: Linda
+  - family: Krishnan
+    given: Rukmini
+  container-title: "What's Social about Social Cognition? Research on Socially Shared Cognition in Small Groups"
+  publisher: SAGE Publications
+  issued:
+    date-parts:
+    - - 1996
+  page: 57-84
+  DOI: 10.4135/9781483327648.n3
+- id: nekoei2023
+  type: article
+  title: 'Towards Few-Shot Coordination: Revisiting Ad-Hoc Teamplay Challenge in the Game of Hanabi'
+  author:
+  - family: Nekoei
+    given: Hadi
+  - family: Zhao
+    given: Xutong
+  - family: Rajendran
+    given: Janarthanan
+  - family: Liu
+    given: Miao
+  - family: Chandar
+    given: Sarath
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2023
+  DOI: 10.48550/arXiv.2308.10284
+  URL: https://arxiv.org/abs/2308.10284
+- id: pigozzi2025
+  type: article-journal
+  title: Associative conditioning in gene regulatory network models increases integrative causal emergence
+  author:
+  - family: Pigozzi
+    given: Federico
+  - family: Goldstein
+    given: Adam
+  - family: Levin
+    given: Michael
+  container-title: Communications Biology
+  issued:
+    date-parts:
+    - - 2025
+  volume: '8'
+  issue: '1'
+  page: '1072'
+  DOI: 10.1038/s42003-025-08411-2
+- id: pigozzi2026corr
+  type: article-journal
+  title: 'Author Correction: Associative conditioning in gene regulatory network models increases integrative causal emergence'
+  author:
+  - family: Pigozzi
+    given: Federico
+  - family: Goldstein
+    given: Adam
+  - family: Levin
+    given: Michael
+  container-title: Communications Biology
+  issued:
+    date-parts:
+    - - 2026
+  volume: '9'
+  issue: '1'
+  DOI: 10.1038/s42003-026-09668-x
+- id: pigozzi2026rl
+  type: article
+  title: 'The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents'
+  author:
+  - family: Pigozzi
+    given: Federico
+  - family: Levin
+    given: Michael
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2026
+  DOI: 10.48550/arXiv.2605.06746
+  URL: https://arxiv.org/abs/2605.06746
+- id: puschel2021
+  type: article-journal
+  title: Discrete Signal Processing on Meet/Join Lattices
+  author:
+  - family: Püschel
+    given: Markus
+  - family: Seifert
+    given: Bastian
+  - family: Wendler
+    given: Chris
+  container-title: IEEE Transactions on Signal Processing
+  issued:
+    date-parts:
+    - - 2021
+  volume: '69'
+  page: 3571-3584
+  DOI: 10.1109/TSP.2021.3081036
+- id: rassouli2020
+  type: article-journal
+  title: Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure
+  author:
+  - family: Rassouli
+    given: Borzoo
+  - family: Gündüz
+    given: Deniz
+  container-title: IEEE Transactions on Information Forensics and Security
+  issued:
+    date-parts:
+    - - 2020
+  volume: '15'
+  page: 594-603
+  DOI: 10.1109/TIFS.2019.2903658
+- id: rioul2023
+  type: article-journal
+  title: 'The Interplay between Error, Total Variation, Alpha-Entropy and Guessing: Fano and Pinsker Direct and Reverse Inequalities'
+  author:
+  - family: Rioul
+    given: Olivier
+  container-title: Entropy
+  issued:
+    date-parts:
+    - - 2023
+  volume: '25'
+  issue: '7'
+  page: '978'
+  DOI: 10.3390/e25070978
+- id: rosas2024
+  type: article
+  title: 'Software in the natural world: A computational approach to hierarchical emergence'
+  author:
+  - family: Rosas
+    given: Fernando E.
+  - family: Geiger
+    given: Bernhard C.
+  - family: Luppi
+    given: Andrea I.
+  - family: Seth
+    given: Anil K.
+  - family: Polani
+    given: Daniel
+  - family: Gastpar
+    given: Michael
+  - family: Mediano
+    given: Pedro A. M.
+  publisher: arXiv
+  issued:
+    date-parts:
+    - - 2024
+  DOI: 10.48550/arXiv.2402.09090
+  URL: https://arxiv.org/abs/2402.09090
+- id: rosenski2016
+  type: paper-conference
+  title: Multi-Player Bandits – a Musical Chairs Approach
+  author:
+  - family: Rosenski
+    given: Jonathan
+  - family: Shamir
+    given: Ohad
+  - family: Szlak
+    given: Liran
+  container-title: Proceedings of the 33rd International Conference on Machine Learning (ICML), PMLR
+  issued:
+    date-parts:
+    - - 2016
+  volume: '48'
+  page: 155-163
+  URL: https://proceedings.mlr.press/v48/rosenski16.html
+- id: rubenstein2017
+  type: paper-conference
+  title: Causal Consistency of Structural Equation Models
+  author:
+  - family: Rubenstein
+    given: Paul K.
+  - family: Weichwald
+    given: Sebastian
+  - family: Bongers
+    given: Stephan
+  - family: Mooij
+    given: Joris M.
+  - family: Janzing
+    given: Dominik
+  - family: Grosse-Wentrup
+    given: Moritz
+  - family: Schölkopf
+    given: Bernhard
+  container-title: Proceedings of the 33rd Conference on Uncertainty in Artificial Intelligence (UAI)
+  issued:
+    date-parts:
+    - - 2017
+  URL: https://proceedings.mlr.press/r15/rubenstein-17a.html
+- id: solms2019
+  type: article-journal
+  title: The Hard Problem of Consciousness and the Free Energy Principle
+  author:
+  - family: Solms
+    given: Mark
+  container-title: Frontiers in Psychology
+  issued:
+    date-parts:
+    - - 2019
+  volume: '9'
+  page: '2714'
+  DOI: 10.3389/fpsyg.2018.02714
+- id: streitberg1990
+  type: article-journal
+  title: Lancaster Interactions Revisited
+  author:
+  - family: Streitberg
+    given: Bernd
+  container-title: The Annals of Statistics
+  issued:
+    date-parts:
+    - - 1990
+  volume: '18'
+  issue: '4'
+  page: 1878-1885
+  DOI: 10.1214/aos/1176347885
+- id: varela1974
+  type: article-journal
+  title: 'Autopoiesis: The organization of living systems, its characterization and a model'
+  author:
+  - family: Varela
+    given: F. G.
+  - family: Maturana
+    given: H. R.
+  - family: Uribe
+    given: R.
+  container-title: BioSystems
+  issued:
+    date-parts:
+    - - 1974
+  volume: '5'
+  issue: '4'
+  page: 187-196
+  DOI: 10.1016/0303-2647(74)90031-8
+- id: xu2004
+  type: article-journal
+  title: On Polynomials of Least Deviation from Zero in Several Variables
+  author:
+  - family: Xu
+    given: Yuan
+  container-title: Experimental Mathematics
+  issued:
+    date-parts:
+    - - 2004
+  volume: '13'
+  issue: '1'
+  page: 103-112
+  DOI: 10.1080/10586458.2004.10504525
+- id: yang2007
+  type: article-journal
+  title: On the (im)possibility of non-interactive correlation distillation
+  author:
+  - family: Yang
+    given: Ke
+  container-title: Theoretical Computer Science
+  issued:
+    date-parts:
+    - - 2007
+  volume: '382'
+  issue: '2'
+  page: 157-166
+  DOI: 10.1016/j.tcs.2007.03.007

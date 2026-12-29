@@ -1,0 +1,2572 @@
+{
+  "schema": 1,
+  "references_sha256": "4cff55c1f15c62438c6c25162809e5b465f3b83c3d8fcfde529098623866568d",
+  "bibliography_inputs": {
+    "references.yaml": "4cff55c1f15c62438c6c25162809e5b465f3b83c3d8fcfde529098623866568d"
+  },
+  "entries": [
+    {
+      "id": "abel2025",
+      "doi": "10.48550/arXiv.2502.04403",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Agency Is Frame-Dependent",
+          "registry": [
+            "Agency Is Frame-Dependent"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "abel",
+          "registry": "abel",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2025
+          ],
+          "registry": [
+            2025
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:05.322543+00:00",
+      "record_sha256": "835e8ae83bb641e7494cf40e53240176273278d845d5994f11b01a7e1f48fcd4",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "acevedo2025",
+      "doi": "10.1007/s10208-025-09718-6",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Wonderful Geometry of the Vandermonde Map",
+          "registry": [
+            "The Wonderful Geometry of the Vandermonde map"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "acevedo",
+          "registry": "acevedo",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2025
+          ],
+          "registry": [
+            2025,
+            2025,
+            2026,
+            2025
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Foundations of Computational Mathematics",
+          "registry": [
+            "Foundations of Computational Mathematics"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "26",
+          "registry": "26",
+          "match": true
+        },
+        "issue": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "2005-2051",
+          "registry": "2005-2051",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:06.082037+00:00",
+      "record_sha256": "e465cad03ac41b996195c1ba9bcbed3dd2b9ef81295a164a03eb635d65dc2fad",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "albert2015",
+      "doi": "10.1214/15-AOS1351",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Bootstrap and permutation tests of independence for point processes",
+          "registry": [
+            "Bootstrap and permutation tests of independence for point processes"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "albert",
+          "registry": "albert",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2015
+          ],
+          "registry": [
+            2015,
+            2015,
+            2015
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "The Annals of Statistics",
+          "registry": [
+            "The Annals of Statistics"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "43",
+          "registry": "43",
+          "match": true
+        },
+        "issue": {
+          "reference": "6",
+          "registry": "6",
+          "match": true
+        },
+        "page": {
+          "reference": "2537-2564",
+          "registry": "2537-2564",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:07.471781+00:00",
+      "record_sha256": "6d28a5bae945c97f485c80643abf4af8572f9df85afbd1189cae5c9ac0e789c1",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "alonsomeijide2024",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:11.030087+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2139/ssrn.6556572",
+          "title": [
+            "The Partition Lattice Value for Global Cooperative Games"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2139/ssrn.5370674",
+          "title": [
+            "The Partition Lattice Value for Global Cooperative Games"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.dam.2026.12.031",
+          "title": [
+            "The Partition lattice value for global cooperative games"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "amir2026",
+      "doi": "10.1111/tops.70055",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Preference-Based Representations for Collective Agency",
+          "registry": [
+            "Preference‐Based Representations for Collective Agency"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "amir",
+          "registry": "amir",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026,
+            2026,
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Topics in Cognitive Science",
+          "registry": [
+            "Topics in Cognitive Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:12.599643+00:00",
+      "record_sha256": "90b8ecc87cd2c8015a2f93d197955024ac8cc9eee921645e5821c833d7664c46",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "argote2018",
+      "doi": "10.1287/orsc.2017.1176",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Effects of Communication Networks and Turnover on Transactive Memory and Group Performance",
+          "registry": [
+            "The Effects of Communication Networks and Turnover on Transactive Memory and Group Performance"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "argote",
+          "registry": "argote",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2018
+          ],
+          "registry": [
+            2018,
+            2018,
+            2018
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Organization Science",
+          "registry": [
+            "Organization Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "29",
+          "registry": "29",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "191-206",
+          "registry": "191-206",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:13.198843+00:00",
+      "record_sha256": "c929776f49a191f3a1bdfd830fd1bb6b74c3c1ca6797568666c9f8c4b22568bd",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "baake2016",
+      "doi": "10.3934/dcds.2016.36.63",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The general recombination equation in continuous time and its solution",
+          "registry": [
+            "The general recombination equationin continuous time and its solution"
+          ],
+          "registry_subtitle": [],
+          "similarity": 0.9928057553956835,
+          "match": true
+        },
+        "author": {
+          "reference": "baake",
+          "registry": "baake",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2016
+          ],
+          "registry": [
+            2016,
+            2016,
+            2016
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Discrete and Continuous Dynamical Systems",
+          "registry": [
+            "Discrete and Continuous Dynamical Systems"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "36",
+          "registry": "36",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "63-95",
+          "registry": "63-95",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:13.792592+00:00",
+      "record_sha256": "d0676fd8adb696601ce24af0052e5c7a2e73451f47568fbefa223407d17adcbc",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "baltieri2024",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:17.378089+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.31234/osf.io/rqu7s_v2",
+          "title": [
+            "Mathematical approaches to the study of agents"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.31234/osf.io/rqu7s_v1",
+          "title": [
+            "Mathematical approaches to the study of agents"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.neucom.2026.134399",
+          "title": [
+            "Active inference for action-unaware agents"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "bateson1972",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:20.773183+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1108/03684920710777513",
+          "title": [
+            "“The logical categories of learning and communication”: reconsidered from a polycontextural point of view"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-3-642-65364-3_3",
+          "title": [
+            "Categories of Categories and Categories of Functors"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/b978-0-08-016623-0.50012-9",
+          "title": [
+            "The Growth of Logical Thinking"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "chalupka2016",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:24.024661+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1007/978-981-10-0932-7_5",
+          "title": [
+            "Multi-wavelength and Multi-level (MW/ML) Storage Systems"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-1-4899-7993-3_225-2",
+          "title": [
+            "Multi-level Recovery and the ARIES Algorithm"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2139/ssrn.2773548",
+          "title": [
+            "Regulatory Networks, Legal Federalism, and Multi-Level Regulatory Systems"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "collet2023",
+      "doi": "10.1098/rstb.2022.0060",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Mechanisms of collective learning: how can animal groups improve collective performance when repeating a task?",
+          "registry": [
+            "Mechanisms of collective learning: how can animal groups improve collective performance when repeating a task?"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "collet",
+          "registry": "collet",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023,
+            2023,
+            2023,
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Philosophical Transactions of the Royal Society B",
+          "registry": [
+            "Philosophical Transactions of the Royal Society B"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "378",
+          "registry": "378",
+          "match": true
+        },
+        "issue": {
+          "reference": "1874",
+          "registry": "1874",
+          "match": true
+        },
+        "page": {
+          "reference": "20220060",
+          "registry": null,
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:24.892511+00:00",
+      "record_sha256": "35796cdf31aca085c262f7f674f8965e84618bc67a9294f2c2649c8d71a75552",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "cortespoza2026",
+      "doi": "10.1016/j.biosystems.2026.105970",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "When does a collection become an agent? Aligned error correction and identity persistence in multiscale systems",
+          "registry": [
+            "When does a collection become an agent? Aligned error correction and identity persistence in multiscale systems"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "cortes poza",
+          "registry": "cortes poza",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026,
+            2026,
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "BioSystems",
+          "registry": [
+            "BioSystems"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "270",
+          "registry": "270",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "105970",
+          "registry": "105970",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:25.477488+00:00",
+      "record_sha256": "7d1bfd972a727a1d2e86a8a293cab1ed93d720202862e9e3fc2dbdfb42f186a2",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "dohare2024",
+      "doi": "10.1038/s41586-024-07711-7",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Loss of plasticity in deep continual learning",
+          "registry": [
+            "Loss of plasticity in deep continual learning"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "dohare",
+          "registry": "dohare",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2024
+          ],
+          "registry": [
+            2024,
+            2024,
+            2024,
+            2024
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Nature",
+          "registry": [
+            "Nature"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "632",
+          "registry": "632",
+          "match": true
+        },
+        "issue": {
+          "reference": "8026",
+          "registry": "8026",
+          "match": true
+        },
+        "page": {
+          "reference": "768-774",
+          "registry": "768-774",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:26.225860+00:00",
+      "record_sha256": "be2ad1c700c119730444dc4be54d8358f0ca8cd5a7c2770065515414b84c04aa",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "dowling1975",
+      "doi": "10.2307/2039773",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Whitney number inequalities for geometric lattices",
+          "registry": [
+            "Whitney number inequalities for geometric lattices"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "dowling",
+          "registry": "dowling",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1975
+          ],
+          "registry": [
+            1975,
+            1975,
+            1975
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings of the American Mathematical Society",
+          "registry": [
+            "Proceedings of the American Mathematical Society"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "47",
+          "registry": "47",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "504-512",
+          "registry": "504-512",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:27.448682+00:00",
+      "record_sha256": "452324f6b014a0e47ccbfb486efa7444fca36cba753e101292b7ce0feea486ab",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "finn2017",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:30.705789+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.5220/0013114600003912",
+          "title": [
+            "Deep Image Clustering with Model-Agnostic Meta-Learning"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/isc260477.2024.11004295",
+          "title": [
+            "Study on Adaptation of Model-Agnostic Meta-Learning Integrated Deep Q-Learning for HVAC Control"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/taslp.2023.3275029",
+          "title": [
+            "Model-Agnostic Meta-Learning for Fast Text-Dependent Speaker Embedding Adaptation"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "fong2019",
+      "doi": "10.1109/LICS.2019.8785665",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Backprop as Functor: A compositional perspective on supervised learning",
+          "registry": [
+            "Backprop as Functor: A compositional perspective on supervised learning"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "fong",
+          "registry": "fong",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2019 34th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)",
+          "registry": [
+            "2019 34th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "1-13",
+          "registry": "1-13",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:31.278941+00:00",
+      "record_sha256": "af586805acf1cb5340f42a5a779ac25598534879e0190e9be416c3449d5bcbc9",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "friston2013",
+      "doi": "10.1098/rsif.2013.0475",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Life as we know it",
+          "registry": [
+            "Life as we know it"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "friston",
+          "registry": "friston",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2013
+          ],
+          "registry": [
+            2013,
+            2013,
+            2013,
+            2013
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Journal of the Royal Society Interface",
+          "registry": [
+            "Journal of The Royal Society Interface"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "10",
+          "registry": "10",
+          "match": true
+        },
+        "issue": {
+          "reference": "86",
+          "registry": "86",
+          "match": true
+        },
+        "page": {
+          "reference": "20130475",
+          "registry": "20130475",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:32.015328+00:00",
+      "record_sha256": "de415079a29d13c132793c053366d790daee71cfa9f9004964041b028e17a17d",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "geiger2022",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:35.402589+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1016/j.eswa.2026.131851",
+          "title": [
+            "Causal structure-enhanced branch neural networks for interpretable and robust regression"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/0893-6080(88)90221-3",
+          "title": [
+            "Understanding the structure of causal events"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.neunet.2022.03.034",
+          "title": [
+            "Think positive: An interpretable neural network for image recognition"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "hledik2019",
+      "doi": "10.1109/ITW44776.2019.8989292",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A Tight Upper Bound on Mutual Information",
+          "registry": [
+            "A Tight Upper Bound on Mutual Information"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "hledik",
+          "registry": "hledik",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2019 IEEE Information Theory Workshop (ITW)",
+          "registry": [
+            "2019 IEEE Information Theory Workshop (ITW)"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "1-5",
+          "registry": "1-5",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:35.960715+00:00",
+      "record_sha256": "13e3e1f36a7498c9a8a646f9d5b3734b2e0f8f3c1ab55800438c1a080cde8211",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "hoeffding1963",
+      "doi": "10.1080/01621459.1963.10500830",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Probability Inequalities for Sums of Bounded Random Variables",
+          "registry": [
+            "Probability Inequalities for Sums of Bounded Random Variables"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "hoeffding",
+          "registry": "hoeffding",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1963
+          ],
+          "registry": [
+            1963,
+            1963,
+            1963,
+            2012
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Journal of the American Statistical Association",
+          "registry": [
+            "Journal of the American Statistical Association"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "58",
+          "registry": "58",
+          "match": true
+        },
+        "issue": {
+          "reference": "301",
+          "registry": "301",
+          "match": true
+        },
+        "page": {
+          "reference": "13-30",
+          "registry": "13-30",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:36.684583+00:00",
+      "record_sha256": "d08aabb18b59d69c8ceedddb35cc82f2d2bd2bdcffca441decfd8700333a6595",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "hoel2013",
+      "doi": "10.1073/pnas.1314922110",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Quantifying causal emergence shows that macro can beat micro",
+          "registry": [
+            "Quantifying causal emergence shows that macro can beat micro"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "hoel",
+          "registry": "hoel",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2013
+          ],
+          "registry": [
+            2013,
+            2013,
+            2013,
+            2013
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings of the National Academy of Sciences",
+          "registry": [
+            "Proceedings of the National Academy of Sciences"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "110",
+          "registry": "110",
+          "match": true
+        },
+        "issue": {
+          "reference": "49",
+          "registry": "49",
+          "match": true
+        },
+        "page": {
+          "reference": "19790-19795",
+          "registry": "19790-19795",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:37.249850+00:00",
+      "record_sha256": "2ee6e9fcfdf54b7d377550c6385f1a3a6ab777679cfa8e5b4f6c7e11fb28d55f",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "hu2020",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:40.378099+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2139/ssrn.5517119",
+          "title": [
+            "Attribute Affinity Coordination Debiasing for Generalized Zero-shot Learning"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.21203/rs.3.rs-1885266/v1",
+          "title": [
+            "Unspecialized Belief Learning for Zero-Shot Coordination"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.65109/ypoh6008",
+          "title": [
+            "Any-Play: An Intrinsic Augmentation for Zero-Shot Coordination"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "janson2021",
+      "doi": "10.1002/mana.201900274",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Tensor norms on ordered normed spaces, polarization constants, and exchangeable distributions",
+          "registry": [
+            "Tensor norms on ordered normed spaces, polarization constants, and exchangeable distributions"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "janson",
+          "registry": "janson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2021
+          ],
+          "registry": [
+            2021,
+            2021,
+            2021,
+            2021
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Mathematische Nachrichten",
+          "registry": [
+            "Mathematische Nachrichten"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "294",
+          "registry": "294",
+          "match": true
+        },
+        "issue": {
+          "reference": "8",
+          "registry": "8",
+          "match": true
+        },
+        "page": {
+          "reference": "1484-1522",
+          "registry": "1484-1522",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:40.923770+00:00",
+      "record_sha256": "52bc08ef9f26c59601aa2cbf8553728a68dd85f95a3e55770a15bcd6f9922272",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "kenton2023",
+      "doi": "10.1016/j.artint.2023.103963",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Discovering agents",
+          "registry": [
+            "Discovering agents"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "kenton",
+          "registry": "kenton",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023,
+            2023,
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Artificial Intelligence",
+          "registry": [
+            "Artificial Intelligence"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "322",
+          "registry": "322",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "103963",
+          "registry": "103963",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:41.671407+00:00",
+      "record_sha256": "8fb235046a83db0dff826602c825e1d5d71c31b6575f10973311eefbccfca4c8",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "kovacec2012",
+      "doi": "10.1080/03081087.2011.588438",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A note on extrema of linear combinations of elementary symmetric functions",
+          "registry": [
+            "A note on extrema of linear combinations of elementary symmetric functions"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "kovacec",
+          "registry": "kovacec",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2012
+          ],
+          "registry": [
+            2011,
+            2011,
+            2012,
+            2011
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Linear and Multilinear Algebra",
+          "registry": [
+            "Linear and Multilinear Algebra"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "60",
+          "registry": "60",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "219-224",
+          "registry": "219-224",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:42.328015+00:00",
+      "record_sha256": "aeae6ed652c05567046688ae0f61a8b46266203d95eb6ed06646c0307b3e347b",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "krakauer2020",
+      "doi": "10.1007/s12064-020-00313-7",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The information theory of individuality",
+          "registry": [
+            "The information theory of individuality"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "krakauer",
+          "registry": "krakauer",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2020
+          ],
+          "registry": [
+            2020,
+            2020,
+            2020,
+            2020
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Theory in Biosciences",
+          "registry": [
+            "Theory in Biosciences"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "139",
+          "registry": "139",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "209-223",
+          "registry": "209-223",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:43.001358+00:00",
+      "record_sha256": "600aeca2c9bdfef5b6bbdd4da8b9c204bb27cf157d0e1add63663a5fb57fe816",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lanctot2017",
+      "doi": "10.48550/arXiv.1711.00832",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A Unified Game-Theoretic Approach to Multiagent Reinforcement Learning",
+          "registry": [
+            "A Unified Game-Theoretic Approach to Multiagent Reinforcement Learning"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lanctot",
+          "registry": "lanctot",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2017
+          ],
+          "registry": [
+            2017
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:43.506522+00:00",
+      "record_sha256": "64b03b97bf50267a46f24ba94caee67606d0658ee4f0cb28d8cd20bfdd6eda12",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "levin2025",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:46.525145+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.21203/rs.3.rs-6222968/v1",
+          "title": [
+            "Evolving Neural Networks Reveal Emergent Collective Behavior from Minimal Agent Interactions"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.20944/preprints202511.1370.v1",
+          "title": [
+            "Multi-Agent LLM Systems: From Emergent Collaboration to Structured Collective Intelligence"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1101/2024.03.01.582983",
+          "title": [
+            "Collective intelligence facilitates emergent resource partitioning through frequency dependent learning"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "lewis2005",
+      "doi": "10.1287/orsc.1050.0143",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Transactive Memory Systems, Learning, and Learning Transfer",
+          "registry": [
+            "Transactive Memory Systems, Learning, and Learning Transfer"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lewis",
+          "registry": "lewis",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2005
+          ],
+          "registry": [
+            2005,
+            2005,
+            2005
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Organization Science",
+          "registry": [
+            "Organization Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "16",
+          "registry": "16",
+          "match": true
+        },
+        "issue": {
+          "reference": "6",
+          "registry": "6",
+          "match": true
+        },
+        "page": {
+          "reference": "581-598",
+          "registry": "581-598",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:47.075775+00:00",
+      "record_sha256": "7a63aa431ec7d8331b6a208722f0e0d6465d8d0d66dfae00d5825875b19519bc",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "liu2023",
+      "doi": "10.48550/arXiv.2306.00904",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Interaction Measures, Partition Lattices and Kernel Tests for High-Order Interactions",
+          "registry": [
+            "Interaction Measures, Partition Lattices and Kernel Tests for High-Order Interactions"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "liu",
+          "registry": "liu",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:47.576250+00:00",
+      "record_sha256": "5f397ef756369a0962a43ee9f186fb9802e7f199ffae0ca5fa40f705a0444e35",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lovden2026",
+      "doi": "10.1038/s41539-026-00441-7",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Learning: One definition to rule them all?",
+          "registry": [
+            "Learning: One definition to rule them all?"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lovden",
+          "registry": "lovden",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026,
+            2026,
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "<span class=\"nocase\">npj</span> Science of Learning",
+          "registry": [
+            "npj Science of Learning"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "11",
+          "registry": "11",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:48.272013+00:00",
+      "record_sha256": "874984cf9a2db01fc4a643e356a3e04f8c41678c49013d44c45424d8bd6c8cf6",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lu2023",
+      "doi": "10.48550/arXiv.2303.09478",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Arbitrary Order Meta-Learning with Simple Population-Based Evolution",
+          "registry": [
+            "Arbitrary Order Meta-Learning with Simple Population-Based Evolution"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lu",
+          "registry": "lu",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:48.675105+00:00",
+      "record_sha256": "a295ec989f05d9fcc660f2401a03bd693e35daadcd4b2c1043e28ec3fd8cd10a",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "moreland1996",
+      "doi": "10.4135/9781483327648.n3",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Socially Shared Cognition at Work: Transactive Memory and Group Performance",
+          "registry": [
+            "Socially Shared Cognition at Work: Transactive Memory and\n                    Group Performance"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "moreland",
+          "registry": "moreland",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1996
+          ],
+          "registry": [
+            1996,
+            1996,
+            1996
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "What's Social about Social Cognition? Research on Socially Shared Cognition in Small Groups",
+          "registry": [
+            "What's Social about Social Cognition?\n                    Research on Socially Shared Cognition in Small Groups"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "57-84",
+          "registry": "57-84",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:49.213346+00:00",
+      "record_sha256": "fffd9efc61275b7e4cd768781b007e5c90b1a08c0ec6a625939bdb1c44a7c035",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "nekoei2023",
+      "doi": "10.48550/arXiv.2308.10284",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Towards Few-Shot Coordination: Revisiting Ad-Hoc Teamplay Challenge in the Game of Hanabi",
+          "registry": [
+            "Towards Few-shot Coordination: Revisiting Ad-hoc Teamplay Challenge In the Game of Hanabi"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "nekoei",
+          "registry": "nekoei",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:49.588112+00:00",
+      "record_sha256": "819933e48c287ef476b6db84cdecda998830428f0873ed95ef6b7ef2b01c6640",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "pigozzi2025",
+      "doi": "10.1038/s42003-025-08411-2",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Associative conditioning in gene regulatory network models increases integrative causal emergence",
+          "registry": [
+            "Associative conditioning in gene regulatory network models increases integrative causal emergence"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "pigozzi",
+          "registry": "pigozzi",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2025
+          ],
+          "registry": [
+            2025,
+            2025,
+            2025
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Communications Biology",
+          "registry": [
+            "Communications Biology"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "8",
+          "registry": "8",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "1072",
+          "registry": null,
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:50.453159+00:00",
+      "record_sha256": "911d7b5b3a3e02478d4fbadb196cb8c57b7e1121b299ab259d1c31dc5c7f0a1e",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "pigozzi2026corr",
+      "doi": "10.1038/s42003-026-09668-x",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Author Correction: Associative conditioning in gene regulatory network models increases integrative causal emergence",
+          "registry": [
+            "Author Correction: Associative conditioning in gene regulatory network models increases integrative causal emergence"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "pigozzi",
+          "registry": "pigozzi",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026,
+            2026,
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Communications Biology",
+          "registry": [
+            "Communications Biology"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "9",
+          "registry": "9",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:51.000105+00:00",
+      "record_sha256": "a2a0aa52ee1539f86cf97dee57e2bfcfcd428286638839ce5fb04e7d26163175",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "pigozzi2026rl",
+      "doi": "10.48550/arXiv.2605.06746",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents",
+          "registry": [
+            "The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "pigozzi",
+          "registry": "pigozzi",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:51.974154+00:00",
+      "record_sha256": "d03bc7f9f4a9b2bba49240024bf8983b09394bb4d83152fc336f669c15570202",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "puschel2021",
+      "doi": "10.1109/TSP.2021.3081036",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Discrete Signal Processing on Meet/Join Lattices",
+          "registry": [
+            "Discrete Signal Processing on Meet/Join Lattices"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "puschel",
+          "registry": "puschel",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2021
+          ],
+          "registry": [
+            2021,
+            2021,
+            2021
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IEEE Transactions on Signal Processing",
+          "registry": [
+            "IEEE Transactions on Signal Processing"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "69",
+          "registry": "69",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "3571-3584",
+          "registry": "3571-3584",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:52.630284+00:00",
+      "record_sha256": "807f1ddc94acc61e5e314f21b0f2b3de112ee5a926dababe2ddba17a904bf956",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "rassouli2020",
+      "doi": "10.1109/TIFS.2019.2903658",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure",
+          "registry": [
+            "Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "rassouli",
+          "registry": "rassouli",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2020
+          ],
+          "registry": [
+            2020,
+            2020,
+            2020
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IEEE Transactions on Information Forensics and Security",
+          "registry": [
+            "IEEE Transactions on Information Forensics and Security"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "15",
+          "registry": "15",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "594-603",
+          "registry": "594-603",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:54.192684+00:00",
+      "record_sha256": "f167ee745f8dfa923c02ae27567610d47fac38227e22b0bbe78a47085fcd01d7",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "rioul2023",
+      "doi": "10.3390/e25070978",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Interplay between Error, Total Variation, Alpha-Entropy and Guessing: Fano and Pinsker Direct and Reverse Inequalities",
+          "registry": [
+            "The Interplay between Error, Total Variation, Alpha-Entropy and Guessing: Fano and Pinsker Direct and Reverse Inequalities"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "rioul",
+          "registry": "rioul",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2023
+          ],
+          "registry": [
+            2023,
+            2023,
+            2023
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Entropy",
+          "registry": [
+            "Entropy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "25",
+          "registry": "25",
+          "match": true
+        },
+        "issue": {
+          "reference": "7",
+          "registry": "7",
+          "match": true
+        },
+        "page": {
+          "reference": "978",
+          "registry": "978",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:25:54.923301+00:00",
+      "record_sha256": "748ee17ff241acc0d6cb02ba08e45dd36452d292f2289c0a7e4aafea5c713564",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "rosas2024",
+      "doi": "10.48550/arXiv.2402.09090",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Software in the natural world: A computational approach to hierarchical emergence",
+          "registry": [
+            "Software in the natural world: A computational approach to hierarchical emergence"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "rosas",
+          "registry": "rosas",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2024
+          ],
+          "registry": [
+            2024
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-29T20:25:55.338186+00:00",
+      "record_sha256": "f1b8b4653133a6543e65650201002b0abb07a1f0805cb87e6875701bd12c06cc",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "rosenski2016",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:25:59.396267+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.70675/bcbc0d3ez7443z4ff5z91e2z45c215010c78",
+          "title": [
+            "Massive multi-player multi-armed bandits for internet of things networks"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.17918/00001436",
+          "title": [
+            "Player modeling in adaptive games via multi-armed bandits"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/icnc59896.2024.10556136",
+          "title": [
+            "Decentralized Learning based Optimal Design for RIS-assisted Multi-user Ad-Hoc Network: A Multi-Player Multi-Armed Bandits Approach"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "rubenstein2017",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-29T20:26:02.559922+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1201/9781439800393-9",
+          "title": [
+            "Structural Equation Models"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.32469/10355/109457",
+          "title": [
+            "Causal effect sensitivity across a multiverse of structural equation models"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.32657/10356/167946",
+          "title": [
+            "Linear non-Gaussian acyclic models for causal inference of latent variables in structural equation model"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "solms2019",
+      "doi": "10.3389/fpsyg.2018.02714",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "The Hard Problem of Consciousness and the Free Energy Principle",
+          "registry": [
+            "The Hard Problem of Consciousness and the Free Energy Principle"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "solms",
+          "registry": "solms",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Frontiers in Psychology",
+          "registry": [
+            "Frontiers in Psychology"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "9",
+          "registry": "9",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "2714",
+          "registry": null,
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:26:03.327959+00:00",
+      "record_sha256": "557d1f9ec4a79cc086672e21945160e1e954b18954ef3eb25dd6dc413021817f",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "streitberg1990",
+      "doi": "10.1214/aos/1176347885",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Lancaster Interactions Revisited",
+          "registry": [
+            "Lancaster Interactions Revisited"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "streitberg",
+          "registry": "streitberg",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1990
+          ],
+          "registry": [
+            1990,
+            1990,
+            1990
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "The Annals of Statistics",
+          "registry": [
+            "The Annals of Statistics"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "18",
+          "registry": "18",
+          "match": true
+        },
+        "issue": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "1878-1885",
+          "registry": "1878-1885",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:26:04.069180+00:00",
+      "record_sha256": "ba8e5c54c224419b41e67ef8af08c442c6b8ba79b56be46b8946829eef293717",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "varela1974",
+      "doi": "10.1016/0303-2647(74)90031-8",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Autopoiesis: The organization of living systems, its characterization and a model",
+          "registry": [
+            "Autopoiesis: The organization of living systems, its characterization and a model"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "varela",
+          "registry": "varela",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1974
+          ],
+          "registry": [
+            1974,
+            1974,
+            1974
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "BioSystems",
+          "registry": [
+            "Biosystems"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "5",
+          "registry": "5",
+          "match": true
+        },
+        "issue": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "187-196",
+          "registry": "187-196",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:26:04.614847+00:00",
+      "record_sha256": "4d336ef96a3348bea228b8bc45407d0e463756c1b448dd82da9fa6e228f724dc",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "xu2004",
+      "doi": "10.1080/10586458.2004.10504525",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "On Polynomials of Least Deviation from Zero in Several Variables",
+          "registry": [
+            "On Polynomials of Least Deviation from Zero in Several Variables"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "xu",
+          "registry": "xu",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2004
+          ],
+          "registry": [
+            2004,
+            2004,
+            2004
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Experimental Mathematics",
+          "registry": [
+            "Experimental Mathematics"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "13",
+          "registry": "13",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "103-112",
+          "registry": "103-112",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:26:05.175882+00:00",
+      "record_sha256": "96044a4843f256411cc31b1d734bd614c1758019f8c0ebd4c2ad612b9ba96151",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "yang2007",
+      "doi": "10.1016/j.tcs.2007.03.007",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "On the (im)possibility of non-interactive correlation distillation",
+          "registry": [
+            "On the (im)possibility of non-interactive correlation distillation"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "yang",
+          "registry": "yang",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2007
+          ],
+          "registry": [
+            2007,
+            2007,
+            2007
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Theoretical Computer Science",
+          "registry": [
+            "Theoretical Computer Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "382",
+          "registry": "382",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "157-166",
+          "registry": "157-166",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-29T20:26:05.739086+00:00",
+      "record_sha256": "28bb34db67fb6023bc10e35d85731aa99109e5696978bbd5feabcfeb993f8e1b",
+      "suggestions": [],
+      "message": "identity matches"
+    }
+  ]
+}
